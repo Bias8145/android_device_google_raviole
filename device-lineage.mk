@@ -18,6 +18,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     Iwlan
 
+# ViPER4AndroidFX
+include packages/apps/ViPER4AndroidFX/config.mk
+
 # PixelParts
 include packages/apps/PixelParts/device.mk
 

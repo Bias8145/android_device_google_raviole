@@ -10,10 +10,10 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # LunarisOS Flags
 TARGET_OPTIMIZED_DEXOPT := true
-WITH_BCR := true
 WITH_GMS := true
-TARGET_DEFAULT_PIXEL_LAUNCHER := false
+TARGET_DEFAULT_PIXEL_LAUNCHER := true
 TARGET_PIXEL_BOOT_ANIMATION_RES := 1080
+LUNARIS_BUILD_TYPE := SPECIAL
 
 # Inherit device configuration
 DEVICE_CODENAME := oriole
